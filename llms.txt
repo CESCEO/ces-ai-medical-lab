@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2026-12-11 [MEDICAL NEWS] 2026년 12월 11일 의료 뉴스: 단국대병원 QI 경진대회, 스트라이커 FDA 510(k) 허가, 2027년 바이오헬스 수출 388억 달러 전망](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-11.html)
 - [2026-12-10 [MEDICAL NEWS] 2026년 12월 10일 의료 뉴스: 이화의료원 R&BD FAIR, 한국스트라이커 마코 서밋, 희귀질환 의료비 지원 1,489개 질환](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-10.html)
 - [2026-12-09 [MEDICAL NEWS] 2026년 12월 9일 의료 뉴스: 일산병원 관상동맥우회술 1등급, 씨어스 호주 TGA 허가, 전공의 전기모집 지원율 101.9%](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-09.html)
 - [2026-12-08 [MEDICAL NEWS] 2026년 12월 8일 의료 뉴스: 한양대구리병원 AI 해커톤, 필수의료 배상보험 가입률 91.1%, 전담간호사 자격 간호법 개정안](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-08.html)
