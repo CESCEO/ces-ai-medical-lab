@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2026-12-12 [MEDICAL NEWS] 2026년 12월 12일 의료 뉴스: 충남대병원 연례학술대회, 서울대병원 상피내암 임상시험, 응급의료기관 417개소 평가](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-12.html)
 - [2026-12-11 [MEDICAL NEWS] 2026년 12월 11일 의료 뉴스: 단국대병원 QI 경진대회, 스트라이커 FDA 510(k) 허가, 2027년 바이오헬스 수출 388억 달러 전망](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-11.html)
 - [2026-12-10 [MEDICAL NEWS] 2026년 12월 10일 의료 뉴스: 이화의료원 R&BD FAIR, 한국스트라이커 마코 서밋, 희귀질환 의료비 지원 1,489개 질환](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-10.html)
 - [2026-12-09 [MEDICAL NEWS] 2026년 12월 9일 의료 뉴스: 일산병원 관상동맥우회술 1등급, 씨어스 호주 TGA 허가, 전공의 전기모집 지원율 101.9%](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-09.html)
@@ -24,4 +25,3 @@
 - [2026-11-30 [MEDICAL NEWS] 2026년 11월 30일 의료 뉴스: 관상동맥우회술 적정성 평가, 포괄수가 6년 만의 개정, 메드트로닉 2분기 실적](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-11-30.html)
 - [2026-11-28 [MEDICAL NEWS] 2026년 11월 28일 의료 뉴스: 로봇수술 2000례, 서울대병원 AI 심박출량 소프트웨어, 공공정책급여 입법예고](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-11-28.html)
 - [2026-11-27 [MEDICAL NEWS] 2026년 11월 27일 의료 뉴스: 중환자실 전담전문의 37.6%, 손목 관절경 6년 추적, FDA 대장수술 감염 치료제 승인](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-11-27.html)
-- [2026-11-26 [MEDICAL NEWS] 2026년 11월 26일 의료 뉴스: 로봇수술 3,000례, 국산 수술로봇 유럽 수출, 자율형 정형외과 로봇 FDA 신청](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-11-26.html)
