@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2026-12-17 [MEDICAL NEWS] 2026년 12월 17일 의료 뉴스: 이대서울병원 케냐 워크숍, 그레일 FDA 승인, 의료급여 식대 인상](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-17.html)
 - [2026-12-16 [MEDICAL NEWS] 2026년 12월 16일 의료 뉴스: 강원지역암센터 PSA 447명, 이민화 의료창업상, 미국당뇨병학회 CGM 권고 확대](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-16.html)
 - [2026-12-15 [MEDICAL NEWS] 2026년 12월 15일 의료 뉴스: 부산대병원 TAVI 300례, 서울성모병원 KDDW 수상, 복막투석 재택관리 본인부담 7%](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-15.html)
 - [2026-12-14 [MEDICAL NEWS] 2026년 12월 14일 의료 뉴스: 고려대 구로병원 3T MRI 도입, 텐텍 천만불 수출의 탑, 지역거점공공병원 평가 41곳](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-14.html)
@@ -24,4 +25,3 @@
 - [2026-12-04 [MEDICAL NEWS] 2026년 12월 4일 의료 뉴스: 경기도 예방가능외상사망률 6.6%, 파마리서치 리:이넥스 허가, 미 CMS 연속혈당측정기 급여 제안](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-04.html)
 - [2026-12-03 [MEDICAL NEWS] 2026년 12월 3일 의료 뉴스: 서울부민병원 의료질평가 가 등급, 다빈치 5 첫 수술, 병·의원 가업상속공제 포함](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-03.html)
 - [2026-12-02 [MEDICAL NEWS] 2026년 12월 2일 의료 뉴스: 경북대병원 심뇌혈관센터 재지정, 천골질고정술 시간 33% 단축, 비만치료제 DUR 점검](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-02.html)
-- [2026-12-01 [MEDICAL NEWS] 2026년 12월 1일 의료 뉴스: 강원권 첫 준보훈병원, 복합 판막수술 최소침습, 희귀·중증난치질환 본인부담률 7%](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-01.html)
