@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2026-12-19 [MEDICAL NEWS] 2026년 12월 19일 의료 뉴스: 서울아산병원 데이터 품질대상, 인바디 성과공유회, 첨단재생의료 심의](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-19.html)
 - [2026-12-18 [MEDICAL NEWS] 2026년 12월 18일 의료 뉴스: 진료협력 우수사례 공모전, 코어라인소프트 포상, 메드트로닉 IVL 투자](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-18.html)
 - [2026-12-17 [MEDICAL NEWS] 2026년 12월 17일 의료 뉴스: 이대서울병원 케냐 워크숍, 그레일 FDA 승인, 의료급여 식대 인상](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-17.html)
 - [2026-12-16 [MEDICAL NEWS] 2026년 12월 16일 의료 뉴스: 강원지역암센터 PSA 447명, 이민화 의료창업상, 미국당뇨병학회 CGM 권고 확대](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-16.html)
@@ -24,4 +25,3 @@
 - [2026-12-07 [MEDICAL NEWS] 2026년 12월 7일 의료 뉴스: 서울대병원 SMICU 이송 1만 건, 의료질평가 13년 만의 개편, FDA 수술로봇 워크숍](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-07.html)
 - [2026-12-05 [MEDICAL NEWS] 2026년 12월 5일 의료 뉴스: 전북대병원 EMR 2주기 인증, 한국스트라이커 마코 숄더 국내 출시 발표, 제3차 공공보건의료 기본계획](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-05.html)
 - [2026-12-04 [MEDICAL NEWS] 2026년 12월 4일 의료 뉴스: 경기도 예방가능외상사망률 6.6%, 파마리서치 리:이넥스 허가, 미 CMS 연속혈당측정기 급여 제안](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-04.html)
-- [2026-12-03 [MEDICAL NEWS] 2026년 12월 3일 의료 뉴스: 서울부민병원 의료질평가 가 등급, 다빈치 5 첫 수술, 병·의원 가업상속공제 포함](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-03.html)
