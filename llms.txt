@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2026-12-22 [MEDICAL NEWS] 2026년 12월 22일 의료 뉴스: 심뇌혈관 지역 심포지엄, 노쇠 선별 AI 연구, 메디인테크 시리즈 C 마무리](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-22.html)
 - [2026-12-21 [MEDICAL NEWS] 2026년 12월 21일 의료 뉴스: 원광대병원 간호사의 날, 소아청소년 비만 관리체계, 비대면진료 12월 24일 시행](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-21.html)
 - [2026-12-19 [MEDICAL NEWS] 2026년 12월 19일 의료 뉴스: 서울아산병원 데이터 품질대상, 인바디 성과공유회, 첨단재생의료 심의](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-19.html)
 - [2026-12-18 [MEDICAL NEWS] 2026년 12월 18일 의료 뉴스: 진료협력 우수사례 공모전, 코어라인소프트 포상, 메드트로닉 IVL 투자](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-18.html)
@@ -24,4 +25,3 @@
 - [2026-12-09 [MEDICAL NEWS] 2026년 12월 9일 의료 뉴스: 일산병원 관상동맥우회술 1등급, 씨어스 호주 TGA 허가, 전공의 전기모집 지원율 101.9%](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-09.html)
 - [2026-12-08 [MEDICAL NEWS] 2026년 12월 8일 의료 뉴스: 한양대구리병원 AI 해커톤, 필수의료 배상보험 가입률 91.1%, 전담간호사 자격 간호법 개정안](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-08.html)
 - [2026-12-07 [MEDICAL NEWS] 2026년 12월 7일 의료 뉴스: 서울대병원 SMICU 이송 1만 건, 의료질평가 13년 만의 개편, FDA 수술로봇 워크숍](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-07.html)
-- [2026-12-05 [MEDICAL NEWS] 2026년 12월 5일 의료 뉴스: 전북대병원 EMR 2주기 인증, 한국스트라이커 마코 숄더 국내 출시 발표, 제3차 공공보건의료 기본계획](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-05.html)
