@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2026-12-24 [MEDICAL NEWS] 2026년 12월 24일 의료 뉴스: 일산병원 8년 연속 S등급, 폐경 여성 214만 명 연구, 마약류 DUR 확인 시행](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-24.html)
 - [2026-12-23 [MEDICAL NEWS] 2026년 12월 23일 의료 뉴스: 의료질평가 6년 연속 1등급, 직장암 문합부 누출 분석, 보건의료 유망기술 30개](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-23.html)
 - [2026-12-22 [MEDICAL NEWS] 2026년 12월 22일 의료 뉴스: 심뇌혈관 지역 심포지엄, 노쇠 선별 AI 연구, 메디인테크 시리즈 C 마무리](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-22.html)
 - [2026-12-21 [MEDICAL NEWS] 2026년 12월 21일 의료 뉴스: 원광대병원 간호사의 날, 소아청소년 비만 관리체계, 비대면진료 12월 24일 시행](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-21.html)
@@ -24,4 +25,3 @@
 - [2026-12-11 [MEDICAL NEWS] 2026년 12월 11일 의료 뉴스: 단국대병원 QI 경진대회, 스트라이커 FDA 510(k) 허가, 2027년 바이오헬스 수출 388억 달러 전망](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-11.html)
 - [2026-12-10 [MEDICAL NEWS] 2026년 12월 10일 의료 뉴스: 이화의료원 R&BD FAIR, 한국스트라이커 마코 서밋, 희귀질환 의료비 지원 1,489개 질환](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-10.html)
 - [2026-12-09 [MEDICAL NEWS] 2026년 12월 9일 의료 뉴스: 일산병원 관상동맥우회술 1등급, 씨어스 호주 TGA 허가, 전공의 전기모집 지원율 101.9%](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-09.html)
-- [2026-12-08 [MEDICAL NEWS] 2026년 12월 8일 의료 뉴스: 한양대구리병원 AI 해커톤, 필수의료 배상보험 가입률 91.1%, 전담간호사 자격 간호법 개정안](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-08.html)
