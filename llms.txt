@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2026-12-29 [MEDICAL NEWS] 2026년 12월 29일 의료 뉴스: 세브란스병원 NCSI 6년 연속 1위, 큐렉소 수출국 22개국, 선별집중심사 13개 항목](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-29.html)
 - [2026-12-28 [MEDICAL NEWS] 2026년 12월 28일 의료 뉴스: 분당차병원 상급종합병원 지정, 파인메딕스 3분기 실적, 국가암등록통계 발표](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-28.html)
 - [2026-12-26 [MEDICAL NEWS] 2026년 12월 26일 의료 뉴스: 대전보훈병원 장비 도입, 오큐라이트 유럽 MDR 인증, 필립스 X선 장비 시정조치](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-26.html)
 - [2026-12-25 [MEDICAL NEWS] 2026년 12월 25일 의료 뉴스: 고려대 구로병원 로봇수술 7천례, 상급종합병원 47곳 지정, 나녹스 사업 정리](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-25.html)
@@ -24,4 +25,3 @@
 - [2026-12-16 [MEDICAL NEWS] 2026년 12월 16일 의료 뉴스: 강원지역암센터 PSA 447명, 이민화 의료창업상, 미국당뇨병학회 CGM 권고 확대](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-16.html)
 - [2026-12-15 [MEDICAL NEWS] 2026년 12월 15일 의료 뉴스: 부산대병원 TAVI 300례, 서울성모병원 KDDW 수상, 복막투석 재택관리 본인부담 7%](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-15.html)
 - [2026-12-14 [MEDICAL NEWS] 2026년 12월 14일 의료 뉴스: 고려대 구로병원 3T MRI 도입, 텐텍 천만불 수출의 탑, 지역거점공공병원 평가 41곳](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-14.html)
-- [2026-12-12 [MEDICAL NEWS] 2026년 12월 12일 의료 뉴스: 충남대병원 연례학술대회, 서울대병원 상피내암 임상시험, 응급의료기관 417개소 평가](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-12.html)
