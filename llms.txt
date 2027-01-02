@@ -11,6 +11,7 @@
 - [AI SALES](https://cesceo.github.io/ces-ai-medical-lab/categories/ai-sales.html): AI로 일하는 의료기기 영업 자동화.
 
 ## 최신 브리핑
+- [2027-01-02 [MEDICAL NEWS] 2027년 1월 2일 의료 뉴스: 원광대병원 헌혈증 405장, 제이브이엠 이집트 파일럿, 실사용증거 가이드라인 개정](https://cesceo.github.io/ces-ai-medical-lab/posts/2027-01-02.html)
 - [2027-01-01 [MEDICAL NEWS] 2027년 1월 1일 의료 뉴스: 강릉아산병원 중환자실 1등급, 국립암센터 유전성 암 변이, 희귀질환 산정특례 77개](https://cesceo.github.io/ces-ai-medical-lab/posts/2027-01-01.html)
 - [2026-12-31 [MEDICAL NEWS] 2026년 12월 31일 의료 뉴스: 서울성모병원 생성형 AI 가이드라인, 림프종 뇌졸중 분석, 전문병원 96개소 지정](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-31.html)
 - [2026-12-30 [MEDICAL NEWS] 2026년 12월 30일 의료 뉴스: 서울아산병원 심장병원 아웃컴스북, 엘앤케이바이오메드 4개 지역 계약, 마취 적정성 평가 1등급 262개소](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-30.html)
@@ -24,4 +25,3 @@
 - [2026-12-21 [MEDICAL NEWS] 2026년 12월 21일 의료 뉴스: 원광대병원 간호사의 날, 소아청소년 비만 관리체계, 비대면진료 12월 24일 시행](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-21.html)
 - [2026-12-19 [MEDICAL NEWS] 2026년 12월 19일 의료 뉴스: 서울아산병원 데이터 품질대상, 인바디 성과공유회, 첨단재생의료 심의](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-19.html)
 - [2026-12-18 [MEDICAL NEWS] 2026년 12월 18일 의료 뉴스: 진료협력 우수사례 공모전, 코어라인소프트 포상, 메드트로닉 IVL 투자](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-18.html)
-- [2026-12-17 [MEDICAL NEWS] 2026년 12월 17일 의료 뉴스: 이대서울병원 케냐 워크숍, 그레일 FDA 승인, 의료급여 식대 인상](https://cesceo.github.io/ces-ai-medical-lab/posts/2026-12-17.html)
